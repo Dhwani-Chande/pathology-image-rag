@@ -1,8 +1,14 @@
 # Pathology Image RAG
 
-CS 594: Vector Databases, Fall 2026, UIC (Prof. A. Asudeh)
+Describe a pathology image that has no text by finding visually similar images in a vector database and letting an LLM summarize their notes.
+
+![query image and its 5 nearest neighbors](docs/images/demo_6591396f956b4b74.png)
 
 **Video demo:** https://youtu.be/N14Llq519Xg
+
+**Stack:** PLIP / CLIP embeddings · Qdrant · FAISS · Groq LLM (`gpt-oss-120b`) · Streamlit
+
+Course project for CS 594: Vector Databases, Fall 2026, UIC (Prof. A. Asudeh)
 
 ## 1. Team
 
@@ -123,7 +129,7 @@ Some design decisions worth explaining:
 **Setup**
 
 ```bash
-git clone https://github.com/UIC-CS594-Fall2026/pathology-image-rag.git
+git clone https://github.com/Dhwani-Chande/pathology-image-rag.git
 cd pathology-image-rag
 python3 -m venv ~/venvs/pathrag
 source ~/venvs/pathrag/bin/activate
